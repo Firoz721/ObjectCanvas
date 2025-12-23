@@ -1,0 +1,148 @@
+
+<div *ngIf="showLayout">
+<header class="header rounded-5">
+  <div class="container header-inner">
+
+    <!-- Logo + Company Name -->
+    <div class="company-brand">
+      <img src="/assets/oct_logonew.png" class="rounded-pill" alt="Logo">
+      <span>Object Canvas Technology</span>
+    </div>
+
+    <!-- Hamburger Menu -->
+    <div class="hamburger" onclick="document.querySelector('.navbar').classList.toggle('active')">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <ul class="menu">
+
+        <li><a routerLink="" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">
+          <i class="fas fa-home"></i> Home</a>
+        </li>
+
+        <!-- About Dropdown -->
+        <li class="dropdown">
+          <a class="dropbtn"><i class="fas fa-info-circle"></i> About Us</a>
+          <ul class="dropdown-content">
+            <li><a routerLink="/aboutus"><i class="fas fa-building"></i> Company Overview</a></li>
+            <li><a routerLink="/mission"><i class="fas fa-bullseye"></i> Mission</a></li>
+            <li><a routerLink="/vision"><i class="fas fa-eye"></i> Vision</a></li>
+            <li><a routerLink="/teammember"><i class="fas fa-users"></i> Team Member</a></li>
+          </ul>
+        </li>
+
+        <!-- Services Dropdown -->
+        <li class="dropdown">
+          <a class="dropbtn"><i class="fas fa-cogs"></i> Services</a>
+          <ul class="dropdown-content">
+            <li><a routerLink="/services"><i class="fas fa-code"></i> Software Development</a></li>
+            <li><a routerLink="/website-development"><i class="fas fa-globe"></i> Website Development</a></li>
+            <li><a routerLink="/mobile-app-development"><i class="fas fa-mobile-alt"></i> Mobile App Development</a></li>
+            <li><a routerLink="/ecommerce-website"><i class="fas fa-shopping-cart"></i> Ecommerce Website</a></li>
+          </ul>
+        </li>
+
+        <!-- Product Dropdown -->
+        <li class="dropdown">
+          <a class="dropbtn"><i class="fas fa-box-open"></i> Product</a>
+          <ul class="dropdown-content">
+            <li><a routerLink="/product"><i class="fas fa-receipt"></i> Accounting & Inventory</a></li>
+            <li><a routerLink="/pos-software"><i class="fas fa-cash-register"></i> POS Software</a></li>
+            <li><a routerLink="/real-estate-management"><i class="fas fa-building-columns"></i> Real Estate Management</a></li>
+            <li><a routerLink="/production-management"><i class="fas fa-industry"></i> Production Management</a></li>
+          </ul>
+        </li>
+
+        <!-- Academy Dropdown -->
+        <li class="dropdown">
+          <a class="dropbtn"><i class="fas fa-graduation-cap"></i> Academy</a>
+          <ul class="dropdown-content">
+            <li><a routerLink="/academy"><i class="fas fa-laptop"></i> Kids Computing</a></li>
+            <li><a routerLink="/zero-programming"><i class="fas fa-keyboard"></i> Zero Programming</a></li>
+            <li><a routerLink="/freelancing"><i class="fas fa-briefcase"></i> Freelancing</a></li>
+          </ul>
+        </li>
+
+        <li><a routerLink="/blog"><i class="fas fa-blog"></i> Blog</a></li>
+        <li><a routerLink="/contact"><i class="fas fa-envelope"></i> Contact</a></li>
+
+      </ul>
+    </nav>
+  </div>
+</header>
+</div>
+
+
+
+<router-outlet></router-outlet>
+
+
+
+
+<div *ngIf="showLayout">
+
+<footer class="footer rounded-5 ">
+  <div class="footer-container">
+
+    <!-- Footer Column 1 -->
+    <div class="footer-col">
+      <img src="/assets/oct_logonew.png" class="footer-logo rounded-pill" alt="Logo">
+      <p>
+        We provide innovative software, mobile apps, cloud solutions, 
+        and IT services to help businesses grow faster.
+      </p>
+
+      <div class="social-links">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+        <a href="#"><i class="bi bi-github"></i></a>
+        <a href="#"><i class="bi bi-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Footer Column 2 -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a routerLink="/">Home</a></li>
+        <li><a routerLink="/about">About Us</a></li>
+        <li><a routerLink="/services">Services</a></li>
+        <li><a routerLink="/projects">Projects</a></li>
+        <li><a routerLink="/contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Footer Column 3 -->
+    <div class="footer-col">
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="#">Software Development</a></li>
+        <li><a href="#">Mobile App Development</a></li>
+        <li><a href="#">Website Development</a></li>
+        <li><a href="#">Cloud & DevOps</a></li>
+        <li><a href="#">IT Support</a></li>
+      </ul>
+    </div>
+
+    <!-- Footer Column 4 -->
+    <div class="footer-col">
+      <h3>Contact Info</h3>
+      <ul class="contact-info">
+        <li><i class="bi bi-geo-alt justify-content-center"></i>Shahamukdum Thanar Mor ,Oporsite of RDA, Rajshahi, Bangladesh</li>
+        <li><i class="bi bi-phone"></i> +880 1710 638 383</li>
+        <li><i class="bi bi-envelope"></i>helpdesk.objectcanvas@gmail.com</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Object Canvas Technology | All Rights Reserved.</p>
+  </div>
+</footer>
+</div>
+

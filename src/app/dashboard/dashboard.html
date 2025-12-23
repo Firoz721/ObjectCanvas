@@ -1,0 +1,134 @@
+
+<div class="dashboard-layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="/assets/oct_logonew.png" class="brand-logo" />
+      <h2>Object Canvas Technology</h2>
+    </div>
+
+    <ul class="sidebar-menu">
+      <li class="active"><i class="bi bi-house"></i> Dashboard</li>
+
+      <li class="dropdown">
+        <div class="dropdown-title">
+          <i class="bi bi-people"></i> Users
+          <i class="bi bi-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown-menu">
+          <li>All Users</li>
+          <li>Admins</li>
+          <li>Clients</li>
+        </ul>
+      </li>
+
+      <li class="dropdown">
+        <div class="dropdown-title">
+          <i class="bi bi-code-slash"></i> Development
+          <i class="bi bi-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown-menu">
+          <li>Web Development</li>
+          <li>Backend API</li>
+          <li>Frontend UI</li>
+        </ul>
+      </li>
+
+      <li><i class="bi bi-phone"></i> Mobile Apps</li>
+      <li><i class="bi bi-cart"></i> Ecommerce</li>
+      <li><i class="bi bi-graph-up"></i> Reports</li>
+
+      <li class="dropdown">
+        <div class="dropdown-title">
+          <i class="bi bi-gear"></i> Settings
+          <i class="bi bi-chevron-down arrow"></i>
+        </div>
+        <ul class="dropdown-menu">
+          <li>Profile Settings</li>
+          <li>System Settings</li>
+          <li>Permissions</li>
+        </ul>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="top-header">
+      <h1>Dashboard Object Canvas</h1>
+      <div class="header-actions">
+        <div class="notifications">
+          <i class="bi bi-bell"></i>
+          <span class="badge">3</span>
+        </div>
+        <div class="logout-box" id="logoutBtn">
+          <i class="bi bi-box-arrow-right"></i>
+          <span (click)="logout()">Logout</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Dashboard Cards -->
+    <div class="cards">
+      <div class="card">
+        <i class="bi bi-people"></i>
+        <h3>Total Clients</h3>
+        <p>1,250</p>
+      </div>
+      <div class="card">
+        <i class="bi bi-code-slash"></i>
+        <h3>Projects</h3>
+        <p>75</p>
+      </div>
+      <div class="card">
+        <i class="bi bi-phone"></i>
+        <h3>Apps Delivered</h3>
+        <p>32</p>
+      </div>
+      <div class="card">
+        <i class="bi bi-briefcase"></i>
+        <h3>Active Services</h3>
+        <p>18</p>
+      </div>
+      <div class="card">
+        <i class="bi bi-graph-up"></i>
+        <h3>Revenue</h3>
+        <p>$45,000</p>
+      </div>
+      <div class="card">
+        <i class="bi bi-envelope"></i>
+        <h3>Messages</h3>
+        <p>56</p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="dashboard-footer">
+      © 2025 Object Canvas Technology — Dashboard
+    </footer>
+  </main>
+
+</div>
+
+<!-- JS for Dropdown & Logout -->
+<script>
+  // Dropdown toggle
+  const dropdowns = document.querySelectorAll('.dropdown');
+  dropdowns.forEach(drop => {
+    const title = drop.querySelector('.dropdown-title');
+    const menu = drop.querySelector('.dropdown-menu');
+    const arrow = title.querySelector('.arrow');
+    title.addEventListener('click', () => {
+      menu.classList.toggle('open');
+      arrow.classList.toggle('rotated');
+    });
+  });
+
+  // Logout Click
+  const logoutBtn = document.getElementById('logoutBtn');
+  logoutBtn.addEventListener('click', () => {
+    alert("You have been logged out!");
+    // window.location.href = '/login.html'; // uncomment if login page exists
+  });
+</script>

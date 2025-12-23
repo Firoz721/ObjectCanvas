@@ -1,0 +1,355 @@
+/* ===== HERO SECTION ===== */
+.ecom-hero {
+    background: linear-gradient(to right, #4f7fff, #80a4ff);
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.ecom-hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.ecom-hero .subtitle {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.shop-btn {
+    background: white;
+    color: #4f7fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.shop-btn:hover {
+    background: #f0f0f0;
+    transform: translateY(-3px);
+}
+
+/* ===== CATEGORY SECTION ===== */
+.ecom-categories {
+    background: #ffffff;
+    padding: 60px 20px;
+}
+
+.ecom-categories h2 {
+    margin-bottom: 20px;
+}
+
+/* Cards already reused from previous CSS */
+
+/* ===== FEATURED PRODUCTS ===== */
+.featured-products {
+    background: #f5f8ff;
+    padding: 60px 20px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card .img-box {
+    background: #e4e8ff;
+    height: 150px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.buy-btn {
+    background: #4f7fff;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background: #355edc;
+}
+
+
+
+
+
+
+
+body {
+    margin: 0;
+    background: #f5f6fa;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard {
+    display: flex;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    width: 230px;
+    background: #1e1f26;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+    position: fixed;
+}
+
+.sidebar .brand {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar .menu {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar .menu li {
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.sidebar .menu li:hover,
+.sidebar .menu .active {
+    background: #343541;
+}
+
+/* ===== MAIN AREA ===== */
+.main {
+    margin-left: 260px;
+    padding: 20px;
+    width: 100%;
+}
+
+/* TOP BAR */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar input {
+    padding: 10px;
+    width: 200px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* ===== CARDS ===== */
+.cards {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card .number {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* ===== TABLE ===== */
+.table-section {
+    margin-top: 40px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 15px;
+    text-align: left;
+}
+
+table tr:nth-child(even) {
+    background: #f0f2f5;
+}
+
+/* STATUS COLORS */
+.status {
+    padding: 7px 15px;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+}
+
+.delivered {
+    background: #28a745;
+}
+
+.pending {
+    background: #ffc107;
+    color: #000;
+}
+
+.cancelled {
+    background: #dc3545;
+}
+
+
+
+
+
+
+/* ===== ANALYTICS SECTION ===== */
+.analytics-section {
+    margin-top: 40px;
+}
+
+.analytics-section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.analytics-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.analytics-card:hover {
+    transform: translateY(-5px);
+}
+
+.analytics-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.chart-box {
+    background: #e8ecf7;
+    height: 160px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    color: #555;
+}
+
+
+
+
+
+
+
+.users-section {
+    margin-top: 40px;
+}
+
+.users-section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Table Styling */
+.users-section table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.users-section th, .users-section td {
+    padding: 15px;
+    text-align: left;
+}
+
+.users-section tr:nth-child(even) {
+    background: #f0f2f5;
+}
+
+/* Status Colors */
+.status.active {
+    background: #28a745;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.status.pending {
+    background: #ffc107;
+    color: #000;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.status.inactive {
+    background: #dc3545;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Edit Button */
+.edit-btn {
+    background: #4f7fff;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-btn:hover {
+    background: #355edc;
+}

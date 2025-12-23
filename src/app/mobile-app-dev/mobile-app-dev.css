@@ -1,0 +1,280 @@
+ .hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: #fff;
+  }
+
+  .hero-content {
+    max-width: 550px;
+  }
+
+  .hero h1 {
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+
+  .hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+
+  .hero-buttons a {
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-right: 15px;
+  }
+
+  .btn-primary {
+    background: #fff;
+    color: #4f46e5;
+    font-weight: 600;
+  }
+
+  .btn-outline {
+    border: 2px solid #fff;
+    color: #fff;
+    font-weight: 600;
+  }
+
+  .hero-image img {
+    width: 280px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .hero {
+      flex-direction: column;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero-image {
+      margin-top: 40px;
+    }
+  }
+
+
+
+
+
+
+   .hero2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+    background: #f5f7fb;
+    min-height: 90vh;
+  }
+
+  .hero2-text {
+    max-width: 550px;
+  }
+
+  .hero2 h1 {
+    font-size: 48px;
+    font-weight: 800;
+    color: #1f1f1f;
+    margin-bottom: 20px;
+  }
+
+  .hero2 p {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+
+  .btn2-primary {
+    padding: 12px 28px;
+    background: #4f46e5;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 18px;
+  }
+
+  .btn2-link {
+    font-size: 16px;
+    text-decoration: none;
+    color: #4f46e5;
+    font-weight: 600;
+  }
+
+  .hero2-img img {
+    width: 330px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+  }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .hero2 {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .hero2-img {
+      margin-top: 40px;
+    }
+  }
+
+
+
+
+  
+
+  .mobile-app-section {
+    background: #f5f8ff;
+    padding: 60px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.mobile-app-section .container {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.mobile-app-section h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.mobile-app-section .subtitle {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.service-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 15px;
+    color: #666;
+}
+
+
+
+
+
+
+
+
+/* ==== Global Section Style ==== */
+section {
+    padding: 60px 20px;
+    font-family: Arial, sans-serif;
+}
+
+section .container {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+section .subtitle {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* ==== Card Grid Layout ==== */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* ==== Card Style ==== */
+.service-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.service-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 15px;
+    color: #666;
+}
+
+/* ==== Background Variations (Optional) ==== */
+
+/* Mobile App Development section */
+.mobile-app-section {
+    background: #f5f8ff;
+}
+
+/* UI/UX section */
+.uiux-section {
+    background: #ffffff;
+}
+
+/* QA section */
+.qa-section {
+    background: #f5f8ff;
+}
+
+/* Deployment section */
+.deployment-section {
+    background: #ffffff;
+}
+
+
+
+
+.process-section {
+    background: #f5f8ff;
+}

@@ -1,0 +1,45 @@
+<div class="login-background">
+  <div class="login-card">
+
+    <h1>Welcome Back 👋</h1>
+    <p class="subtitle">Sign in to your account</p>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+
+      <!-- Username -->
+      <div class="form-group">
+        <label class="form-label">Username</label>
+        <div class="input-icon">
+          <i class="fa-solid fa-user"></i>
+          <input type="text"
+                 class="form-control"
+                 formControlName="username"
+                 placeholder="Enter Username">
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <div class="input-icon">
+          <i class="fa-solid fa-lock"></i>
+          <input type="password"
+                 class="form-control"
+                 formControlName="password"
+                 placeholder="Enter Password">
+        </div>
+      </div>
+
+      <button type="submit"
+              class="btn w-100"
+              [disabled]="loginForm.invalid">
+        Login
+      </button>
+
+      <div *ngIf="errorMessage" class="alert">
+        {{ errorMessage }}
+      </div>
+
+    </form>
+  </div>
+</div>
